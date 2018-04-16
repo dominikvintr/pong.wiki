@@ -1,1 +1,1 @@
-### [Hlavní stránka](https://github.com/dominikvintr/pong/wiki/Hra)
+### [Hlavní stránka](https://github.com/dominikvintr/pong/wiki/Pong-WIKI)
