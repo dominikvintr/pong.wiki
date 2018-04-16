@@ -1,1 +1,1 @@
-### Dále:
+### Dále: [Hra](https://github.com/dominikvintr/pong/wiki/Hra)
