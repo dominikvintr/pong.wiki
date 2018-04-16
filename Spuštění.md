@@ -11,3 +11,7 @@ Program [JarSplice](http://ninjacave.com/jarsplice) pro vytvoření spustitelné
 *** 
 V projektu je nutno mít přidané soubory s hudbou  
 Klik na tlačítko "**Run**"
+***
+### Spuštění přes JarSplice:
+***
+Jak na to? [http://www.java-gaming.org/index.php?topic=32326.0](http://www.java-gaming.org/index.php?topic=32326.0)
