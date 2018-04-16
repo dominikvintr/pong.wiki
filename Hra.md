@@ -6,4 +6,6 @@ První verze vyšla roku 1972 pod firmou Atari
 
 Hra Pong je 2D zjednodušená verze tenisu 
 
+![Menu](pong/PongMenu.PNG )
+
 
