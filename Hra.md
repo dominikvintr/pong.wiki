@@ -1,4 +1,4 @@
-# Co to je?
+##  Co to je?
 
 Pong je jednou z prvních počítačových her vůbec  
 
