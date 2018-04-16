@@ -15,4 +15,5 @@ Klik na tlačítko "**Run**"
 ### Spuštění přes JarSplice:
 ***
 Jak na to? [http://www.java-gaming.org/index.php?topic=32326.0](http://www.java-gaming.org/index.php?topic=32326.0)  
-**Poznámka**: Výslednou .jar file je nutno umístit do složky spolu s hudbou
+**Poznámka**: Výslednou .jar file je nutno umístit do složky spolu s hudbou  
+Klik na .jar file a je to!
